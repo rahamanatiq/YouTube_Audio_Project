@@ -1,0 +1,9 @@
+venv/
+output/
+__pycache__/
+*.pyc
+.whisper/
+setup_results.txt
+bin/
+obj/
+*.log

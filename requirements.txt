@@ -1,0 +1,26 @@
+# YouTube Audio Processing Pipeline Requirements
+
+# YouTube downloading
+yt-dlp>=2023.10.13
+
+# Audio processing
+pydub>=0.25.1
+audioop-lts; python_version >= "3.13"
+numpy>=1.24.0
+scipy>=1.10.0
+soundfile>=0.12.1
+
+# Noise reduction
+noisereduce>=3.0.0
+
+# Speech recognition (Whisper - best accuracy)
+openai-whisper>=20231117
+
+# For Whisper dependencies
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# FFmpeg is required (install separately)
+# Windows: choco install ffmpeg
+# macOS: brew install ffmpeg
+# Linux: sudo apt-get install ffmpeg
